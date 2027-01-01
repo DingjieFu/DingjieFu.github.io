@@ -412,4 +412,72 @@ table.imgtable, table.imgtable td {
 	min-width: 0;
 }
 
+/* Mobile layout for the homepage */
+@media screen and (max-width: 600px) {
+    html {
+        background-color: #fff;
+    }
 
+    body {
+        margin-block: 0;
+        padding: 0 18px 24px;
+    }
+
+    #layout-content {
+        padding-inline: 0;
+        overflow-wrap: anywhere;
+    }
+
+    /* Keep the profile photo beside the contact details. */
+    #layout-content > table:first-child {
+        width: 100%;
+        table-layout: fixed;
+        border-spacing: 0;
+    }
+
+    #layout-content > table:first-child td:first-child {
+        width: auto;
+        padding: 0 12px 0 0;
+    }
+
+    #layout-content > table:first-child td:last-child {
+        width: 30%;
+        vertical-align: top;
+        padding: 0;
+    }
+
+    #layout-content > table:first-child td:last-child img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    #layout-content div#toptitle h1 {
+        margin-top: 0;
+    }
+
+    div#toptitle {
+        margin-bottom: 0;
+    }
+
+    #layout-content > table:first-child p {
+        text-wrap: balance;
+    }
+
+    #layout-content > table:first-child p:last-child {
+        margin-bottom: 0;
+    }
+
+    #layout-content > ul {
+        padding-inline-start: 1.2em;
+    }
+
+    .clustrmap-scale img,
+    .clustrmap-scale iframe {
+        max-width: 100%;
+    }
+
+    #last-updated {
+        display: inline-block;
+    }
+}
